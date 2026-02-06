@@ -1,23 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Curso</title>
-  <style>
+<header class="header-bg">
+  <div class="overlay">
+    <h1>Português com a Pri</h1>    
+  </div>
+<style>
     body { font-family: Arial, sans-serif; margin: 0; padding: 0;}
     header { background: #005f73; color: white; padding: 40px; text-align: center;}
     .section { padding: 20px; }
     .cta { background: #0a9396; color: white; text-align: center; padding: 15px; margin: 20px; }
     .cta a { color: white; text-decoration: none; font-size: 1.2em; }
-  </style>
-</head>
+.header-bg {
+  background-image: url('img/logo-portugues-com-a-pri.png');
+  background-size: cover;
+  background-position: center;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55); /* escurece a imagem */
+  color: white;  
+  text-align: right
+  width: 100%;
+}
+
+.header-bg h1 {
+  font-size: 2.8em;
+  margin: 0;
+}
+
+.header-bg p {
+  font-size: 1.2em;
+  margin-top: 15px;
+}
+</style>
+</header>
 <body>
 
-<header>
-  <h1>Português com a Pri</h1>
-  <p>Aprenda …</p>
-</header>
 
 <div class="section">
   <h2>Sobre o Curso</h2>
